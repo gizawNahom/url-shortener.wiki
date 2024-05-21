@@ -12,9 +12,6 @@
 ## Redirect URL
 
 * URL id must be valid
-  * Not empty
-  * Not undefined
-  * 9 character alphanumeric
 * URL id must exist
 * Saves clicks based on device type
   * Unknown device types need to saved as "desktop"
@@ -23,5 +20,14 @@
 
 * URL id must be valid
 * URL id must exist
-* 
 
+## Top device types
+
+* URL id must be valid
+* URL id must exist
+
+### Valid URL id 
+
+  * Not empty
+  * Not undefined
+  * 9 character alphanumeric
